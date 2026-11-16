@@ -1,0 +1,11 @@
+model,suite,n_action_steps,success_rate,episodes,eval_seed
+SmolVLA scratch 40k,long,1,57,100,1000
+SmolVLA scratch 40k,long,5,66,100,1000
+SmolVLA scratch 40k,long,10,73,100,1000
+SmolVLA scratch 40k,long,20,75,100,1000
+SmolVLA scratch 40k,long,50,43,100,1000
+SmolVLA scratch 40k,4-suite average,10,83.8,400,1000
+SmolVLA scratch 40k,4-suite average,50,61.5,400,1000
+HuggingFaceVLA/smolvla_libero (official),long,1,35,100,1000
+HuggingFaceVLA/smolvla_libero (official),long,10,37,100,1000
+HuggingFaceVLA/smolvla_libero (official),long,50,17,100,1000

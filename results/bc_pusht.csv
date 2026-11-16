@@ -1,0 +1,12 @@
+variant,epochs,success_rate,mean_max_coverage,episodes
+stay still (baseline),-,0,0.06,100
+image+state -> next action,20,0,0.21,100
+image only (no state),20,0,0.14,100
+predict delta action,20,0,0.19,100
+chunk 16,20,0,0.24,100
+image+state -> next action,100,2,0.18,100
+chunk 16,100,4,0.34,100
+chunk 1 (2 seeds avg),300,1,0.15,200
+chunk 8 (2 seeds avg),300,5.5,0.33,200
+chunk 16 (2 seeds avg),300,5,0.34,200
+chunk 32 (2 seeds avg),300,3,0.30,200

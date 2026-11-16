@@ -1,0 +1,7 @@
+model,init,data,train_steps,batch,trainable_params,spatial,object,goal,long,average,average_ci95,episodes
+SmolVLA,VLM weights + action expert from scratch,100%,40000,32,100M,82.3,95.0,91.3,73.3,85.5,83.4-87.4,1200
+SmolVLA,smolvla_base (full fine-tune of action expert),100%,40000,32,100M,75.3,92.7,91.3,58.3,79.4,77.0-81.6,1200
+SmolVLA,smolvla_base + LoRA r=64 (q/v of action expert),100%,40000,32,3.0M,67.3,87.3,75.0,42.0,67.9,65.2-70.5,1200
+SmolVLA,VLM weights + action expert from scratch,10% (169 demos),10000,32,100M,52.7,71.3,60.3,31.7,54.0,51.2-56.8,1200
+SmolVLA,smolvla_base (full fine-tune of action expert),10% (169 demos),10000,32,100M,52.3,72.3,58.7,28.3,52.9,50.1-55.7,1200
+pi0.5 (official lerobot/pi05_libero_finetuned),-,-,-,-,-,98.0,99.7,95.7,94.3,96.9,95.8-97.8,1200
