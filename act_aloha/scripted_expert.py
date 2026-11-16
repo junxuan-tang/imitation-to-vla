@@ -1,3 +1,5 @@
+# Adapted from scripted_policy.py in ACT (https://github.com/tonyzhaozh/act).
+# Original code: MIT License, Copyright (c) 2023 Tony Z. Zhao. Full text: licenses/ACT_LICENSE
 """
 脚本专家（递方块任务），移植自 ACT 原版仓库 scripted_policy.py。
 

@@ -71,4 +71,4 @@ python vla_libero/aggregate.py scratch40k
 
 ## Acknowledgements
 
-Built on [LeRobot](https://github.com/huggingface/lerobot), [gym-aloha](https://github.com/huggingface/gym-aloha), [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO), [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus) and [SmolVLA](https://huggingface.co/lerobot/smolvla_base). `act_aloha/scripted_expert.py` is adapted from [ACT](https://github.com/tonyzhaozh/act) (MIT).
+Built on [LeRobot](https://github.com/huggingface/lerobot), [gym-aloha](https://github.com/huggingface/gym-aloha), [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO), [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus) and [SmolVLA](https://huggingface.co/lerobot/smolvla_base). `act_aloha/scripted_expert.py` is adapted from [ACT](https://github.com/tonyzhaozh/act) (MIT License, Copyright (c) 2023 Tony Z. Zhao; see `licenses/ACT_LICENSE`).
